@@ -1,282 +1,360 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>Penny Arcade (comics only)</title>
     <link>https://www.penny-arcade.com/comic</link>
     <description>Penny Arcade strips, without the news posts.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 13:21:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:29:06 +0000</lastBuildDate>
     <item>
       <title>.MPREG</title>
-      <link>https://www.penny-arcade.com/comic/2026/12/14/mpreg</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/12/14/mpreg</guid>
+      <link>https://assets.penny-arcade.com/comics/20261214-ATo4YYGC.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/12/14/mpreg</guid>
       <pubDate>Mon, 14 Dec 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261214-ATo4YYGC.jpg" alt=".MPREG" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261214-ATo4YYGC.jpg" alt=".MPREG" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261214-ATo4YYGC.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>With Extreme Prejudice</title>
-      <link>https://www.penny-arcade.com/comic/2026/12/11/with-extreme-prejudice</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/12/11/with-extreme-prejudice</guid>
+      <link>https://assets.penny-arcade.com/comics/20261211-p6OTWcSC.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/12/11/with-extreme-prejudice</guid>
       <pubDate>Fri, 11 Dec 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261211-p6OTWcSC.jpg" alt="With Extreme Prejudice" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261211-p6OTWcSC.jpg" alt="With Extreme Prejudice" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261211-p6OTWcSC.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Disclosure Day</title>
-      <link>https://www.penny-arcade.com/comic/2026/12/09/disclosure-day</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/12/09/disclosure-day</guid>
+      <link>https://assets.penny-arcade.com/comics/20261209-01beEQgP.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/12/09/disclosure-day</guid>
       <pubDate>Wed, 09 Dec 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261209-01beEQgP.jpg" alt="Disclosure Day" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261209-01beEQgP.jpg" alt="Disclosure Day" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261209-01beEQgP.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Dice Dice Baby</title>
-      <link>https://www.penny-arcade.com/comic/2026/12/07/dice-dice-baby</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/12/07/dice-dice-baby</guid>
+      <link>https://assets.penny-arcade.com/comics/20261207-XoTZxOcT.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/12/07/dice-dice-baby</guid>
       <pubDate>Mon, 07 Dec 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261207-XoTZxOcT.jpg" alt="Dice Dice Baby" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261207-XoTZxOcT.jpg" alt="Dice Dice Baby" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261207-XoTZxOcT.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Joltron</title>
-      <link>https://www.penny-arcade.com/comic/2026/12/04/joltron</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/12/04/joltron</guid>
+      <link>https://assets.penny-arcade.com/comics/20261204-j7p8-5-6.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/12/04/joltron</guid>
       <pubDate>Fri, 04 Dec 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261204-j7p8-5-6.jpg" alt="Joltron" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261204-j7p8-5-6.jpg" alt="Joltron" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261204-j7p8-5-6.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>The Sacred Timeline</title>
-      <link>https://www.penny-arcade.com/comic/2026/12/02/the-sacred-timeline</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/12/02/the-sacred-timeline</guid>
+      <link>https://assets.penny-arcade.com/comics/20261202-HavoKeBO.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/12/02/the-sacred-timeline</guid>
       <pubDate>Wed, 02 Dec 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261202-HavoKeBO.jpg" alt="The Sacred Timeline" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261202-HavoKeBO.jpg" alt="The Sacred Timeline" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261202-HavoKeBO.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Resinant Evil</title>
-      <link>https://www.penny-arcade.com/comic/2026/11/30/resinant-evil</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/11/30/resinant-evil</guid>
+      <link>https://assets.penny-arcade.com/comics/20261130-gVUjCtBm.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/11/30/resinant-evil</guid>
       <pubDate>Mon, 30 Nov 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261130-gVUjCtBm.jpg" alt="Resinant Evil" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261130-gVUjCtBm.jpg" alt="Resinant Evil" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261130-gVUjCtBm.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Victor Von Dumb</title>
-      <link>https://www.penny-arcade.com/comic/2026/11/27/victor-von-dumb</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/11/27/victor-von-dumb</guid>
+      <link>https://assets.penny-arcade.com/comics/20261127-L8U35n9m.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/11/27/victor-von-dumb</guid>
       <pubDate>Fri, 27 Nov 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261127-L8U35n9m.jpg" alt="Victor Von Dumb" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261127-L8U35n9m.jpg" alt="Victor Von Dumb" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261127-L8U35n9m.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Return Of the Mack</title>
-      <link>https://www.penny-arcade.com/comic/2026/11/25/return-of-the-mack</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/11/25/return-of-the-mack</guid>
+      <link>https://assets.penny-arcade.com/comics/20261125-Ln6JcefK.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/11/25/return-of-the-mack</guid>
       <pubDate>Wed, 25 Nov 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261125-Ln6JcefK.jpg" alt="Return Of the Mack" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261125-Ln6JcefK.jpg" alt="Return Of the Mack" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261125-Ln6JcefK.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Santa Lucia</title>
-      <link>https://www.penny-arcade.com/comic/2026/11/23/santa-lucia</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/11/23/santa-lucia</guid>
+      <link>https://assets.penny-arcade.com/comics/20261123-ecatP8Jt.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/11/23/santa-lucia</guid>
       <pubDate>Mon, 23 Nov 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261123-ecatP8Jt.jpg" alt="Santa Lucia" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261123-ecatP8Jt.jpg" alt="Santa Lucia" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261123-ecatP8Jt.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Womp Womp</title>
-      <link>https://www.penny-arcade.com/comic/2026/11/20/womp-womp</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/11/20/womp-womp</guid>
+      <link>https://assets.penny-arcade.com/comics/20261120-akCd1Z_o.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/11/20/womp-womp</guid>
       <pubDate>Fri, 20 Nov 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261120-akCd1Z_o.jpg" alt="Womp Womp" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261120-akCd1Z_o.jpg" alt="Womp Womp" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261120-akCd1Z_o.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Mons Publius</title>
-      <link>https://www.penny-arcade.com/comic/2026/11/18/mons-publius</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/11/18/mons-publius</guid>
+      <link>https://assets.penny-arcade.com/comics/20261118-HhzqJzWe.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/11/18/mons-publius</guid>
       <pubDate>Wed, 18 Nov 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261118-HhzqJzWe.jpg" alt="Mons Publius" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261118-HhzqJzWe.jpg" alt="Mons Publius" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261118-HhzqJzWe.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Son Of Lar</title>
-      <link>https://www.penny-arcade.com/comic/2026/11/16/son-of-lar</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/11/16/son-of-lar</guid>
+      <link>https://assets.penny-arcade.com/comics/20261116-_F4ATrR-.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/11/16/son-of-lar</guid>
       <pubDate>Mon, 16 Nov 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261116-_F4ATrR-.jpg" alt="Son Of Lar" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261116-_F4ATrR-.jpg" alt="Son Of Lar" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261116-_F4ATrR-.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Huang Bang</title>
-      <link>https://www.penny-arcade.com/comic/2026/11/13/huang-bang</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/11/13/huang-bang</guid>
+      <link>https://assets.penny-arcade.com/comics/20261113-cGn9c0SD.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/11/13/huang-bang</guid>
       <pubDate>Fri, 13 Nov 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261113-cGn9c0SD.jpg" alt="Huang Bang" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261113-cGn9c0SD.jpg" alt="Huang Bang" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261113-cGn9c0SD.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Gunn Jamm</title>
-      <link>https://www.penny-arcade.com/comic/2026/11/11/gunn-jamm</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/11/11/gunn-jamm</guid>
+      <link>https://assets.penny-arcade.com/comics/20261111-1y2DtKZH.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/11/11/gunn-jamm</guid>
       <pubDate>Wed, 11 Nov 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261111-1y2DtKZH.jpg" alt="Gunn Jamm" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261111-1y2DtKZH.jpg" alt="Gunn Jamm" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261111-1y2DtKZH.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>The Genesis Device</title>
-      <link>https://www.penny-arcade.com/comic/2026/11/09/the-genesis-device</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/11/09/the-genesis-device</guid>
+      <link>https://assets.penny-arcade.com/comics/20261109-FvOgUaE_.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/11/09/the-genesis-device</guid>
       <pubDate>Mon, 09 Nov 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261109-FvOgUaE_.jpg" alt="The Genesis Device" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261109-FvOgUaE_.jpg" alt="The Genesis Device" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261109-FvOgUaE_.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Musical Scares</title>
-      <link>https://www.penny-arcade.com/comic/2026/11/06/musical-scares</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/11/06/musical-scares</guid>
+      <link>https://assets.penny-arcade.com/comics/20261106-QgNAhv2R.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/11/06/musical-scares</guid>
       <pubDate>Fri, 06 Nov 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261106-QgNAhv2R.jpg" alt="Musical Scares" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261106-QgNAhv2R.jpg" alt="Musical Scares" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261106-QgNAhv2R.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Sentinels</title>
-      <link>https://www.penny-arcade.com/comic/2026/11/04/sentinels</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/11/04/sentinels</guid>
+      <link>https://assets.penny-arcade.com/comics/20261104-bMFuACBU.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/11/04/sentinels</guid>
       <pubDate>Wed, 04 Nov 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261104-bMFuACBU.jpg" alt="Sentinels" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261104-bMFuACBU.jpg" alt="Sentinels" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261104-bMFuACBU.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Candyman</title>
-      <link>https://www.penny-arcade.com/comic/2026/11/02/candyman</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/11/02/candyman</guid>
+      <link>https://assets.penny-arcade.com/comics/20261102-_1UfyCXd.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/11/02/candyman</guid>
       <pubDate>Mon, 02 Nov 2026 08:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261102-_1UfyCXd.jpg" alt="Candyman" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261102-_1UfyCXd.jpg" alt="Candyman" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261102-_1UfyCXd.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Mr. Yuk</title>
-      <link>https://www.penny-arcade.com/comic/2026/10/30/mr-yuk</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/10/30/mr-yuk</guid>
+      <link>https://assets.penny-arcade.com/comics/20261030-8dQVQyS9.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/10/30/mr-yuk</guid>
       <pubDate>Fri, 30 Oct 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261030-8dQVQyS9.jpg" alt="Mr. Yuk" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261030-8dQVQyS9.jpg" alt="Mr. Yuk" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261030-8dQVQyS9.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Nautical Naughties</title>
-      <link>https://www.penny-arcade.com/comic/2026/10/28/nautical-naughties</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/10/28/nautical-naughties</guid>
+      <link>https://assets.penny-arcade.com/comics/20261028-sstocAE7.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/10/28/nautical-naughties</guid>
       <pubDate>Wed, 28 Oct 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261028-sstocAE7.jpg" alt="Nautical Naughties" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261028-sstocAE7.jpg" alt="Nautical Naughties" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261028-sstocAE7.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Back To Back Rap Tracks</title>
-      <link>https://www.penny-arcade.com/comic/2026/10/26/back-to-back-rap-tracks</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/10/26/back-to-back-rap-tracks</guid>
+      <link>https://assets.penny-arcade.com/comics/20261026-5nVw-rA0.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/10/26/back-to-back-rap-tracks</guid>
       <pubDate>Mon, 26 Oct 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261026-5nVw-rA0.jpg" alt="Back To Back Rap Tracks" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261026-5nVw-rA0.jpg" alt="Back To Back Rap Tracks" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261026-5nVw-rA0.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Devil Dogs</title>
-      <link>https://www.penny-arcade.com/comic/2026/10/23/devil-dogs</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/10/23/devil-dogs</guid>
+      <link>https://assets.penny-arcade.com/comics/20261023-1p6-q0Q3.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/10/23/devil-dogs</guid>
       <pubDate>Fri, 23 Oct 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261023-1p6-q0Q3.jpg" alt="Devil Dogs" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261023-1p6-q0Q3.jpg" alt="Devil Dogs" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261023-1p6-q0Q3.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>The Tri-Fold Augur</title>
-      <link>https://www.penny-arcade.com/comic/2026/10/21/the-tri-fold-augur</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/10/21/the-tri-fold-augur</guid>
+      <link>https://assets.penny-arcade.com/comics/20261021-oMDk4w7M.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/10/21/the-tri-fold-augur</guid>
       <pubDate>Wed, 21 Oct 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261021-oMDk4w7M.jpg" alt="The Tri-Fold Augur" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261021-oMDk4w7M.jpg" alt="The Tri-Fold Augur" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261021-oMDk4w7M.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>ARC Resort</title>
-      <link>https://www.penny-arcade.com/comic/2026/10/19/arc-resort</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/10/19/arc-resort</guid>
+      <link>https://assets.penny-arcade.com/comics/20261019--tsvg6l2.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/10/19/arc-resort</guid>
       <pubDate>Mon, 19 Oct 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261019--tsvg6l2.jpg" alt="ARC Resort" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261019--tsvg6l2.jpg" alt="ARC Resort" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261019--tsvg6l2.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Hexacon</title>
-      <link>https://www.penny-arcade.com/comic/2026/10/16/hexacon</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/10/16/hexacon</guid>
+      <link>https://assets.penny-arcade.com/comics/20261016-9v-puUb7.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/10/16/hexacon</guid>
       <pubDate>Fri, 16 Oct 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261016-9v-puUb7.jpg" alt="Hexacon" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261016-9v-puUb7.jpg" alt="Hexacon" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261016-9v-puUb7.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Grand Admiral Pron</title>
-      <link>https://www.penny-arcade.com/comic/2026/10/14/grand-admiral-pron</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/10/14/grand-admiral-pron</guid>
+      <link>https://assets.penny-arcade.com/comics/20261014-4zto4dUa.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/10/14/grand-admiral-pron</guid>
       <pubDate>Wed, 14 Oct 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261014-4zto4dUa.jpg" alt="Grand Admiral Pron" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261014-4zto4dUa.jpg" alt="Grand Admiral Pron" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261014-4zto4dUa.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Man-Made Horrors, Part Three</title>
-      <link>https://www.penny-arcade.com/comic/2026/10/12/man-made-horrors-part-three</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/10/12/man-made-horrors-part-three</guid>
+      <link>https://assets.penny-arcade.com/comics/20261012-0qIJVHyc.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/10/12/man-made-horrors-part-three</guid>
       <pubDate>Mon, 12 Oct 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261012-0qIJVHyc.jpg" alt="Man-Made Horrors, Part Three" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261012-0qIJVHyc.jpg" alt="Man-Made Horrors, Part Three" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261012-0qIJVHyc.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Man-Made Horrors, Part Two</title>
-      <link>https://www.penny-arcade.com/comic/2026/10/09/man-made-horrors-part-two</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/10/09/man-made-horrors-part-two</guid>
+      <link>https://assets.penny-arcade.com/comics/20261009-VDHXYnNu.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/10/09/man-made-horrors-part-two</guid>
       <pubDate>Fri, 09 Oct 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261009-VDHXYnNu.jpg" alt="Man-Made Horrors, Part Two" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261009-VDHXYnNu.jpg" alt="Man-Made Horrors, Part Two" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261009-VDHXYnNu.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Man-Made Horrors, Part One</title>
-      <link>https://www.penny-arcade.com/comic/2026/10/07/man-made-horrors-part-one</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/10/07/man-made-horrors-part-one</guid>
+      <link>https://assets.penny-arcade.com/comics/20261007-HKz9eeC3.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/10/07/man-made-horrors-part-one</guid>
       <pubDate>Wed, 07 Oct 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261007-HKz9eeC3.jpg" alt="Man-Made Horrors, Part One" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261007-HKz9eeC3.jpg" alt="Man-Made Horrors, Part One" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261007-HKz9eeC3.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Limited-Time Offer</title>
-      <link>https://www.penny-arcade.com/comic/2026/10/05/limited-time-offer</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/10/05/limited-time-offer</guid>
+      <link>https://assets.penny-arcade.com/comics/20261005-K9p5HnDL.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/10/05/limited-time-offer</guid>
       <pubDate>Mon, 05 Oct 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261005-K9p5HnDL.jpg" alt="Limited-Time Offer" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261005-K9p5HnDL.jpg" alt="Limited-Time Offer" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261005-K9p5HnDL.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>World of Warcraft Never</title>
-      <link>https://www.penny-arcade.com/comic/2026/10/02/world-of-warcraft-never</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/10/02/world-of-warcraft-never</guid>
+      <link>https://assets.penny-arcade.com/comics/20261002-Jd1PjjQ9.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/10/02/world-of-warcraft-never</guid>
       <pubDate>Fri, 02 Oct 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261002-Jd1PjjQ9.jpg" alt="World of Warcraft Never" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261002-Jd1PjjQ9.jpg" alt="World of Warcraft Never" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261002-Jd1PjjQ9.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>The Race Galactic</title>
-      <link>https://www.penny-arcade.com/comic/2026/09/30/the-race-galactic</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/09/30/the-race-galactic</guid>
+      <link>https://assets.penny-arcade.com/comics/20260930-P6yGA-kK.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/09/30/the-race-galactic</guid>
       <pubDate>Wed, 30 Sep 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20260930-P6yGA-kK.jpg" alt="The Race Galactic" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260930-P6yGA-kK.jpg" alt="The Race Galactic" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20260930-P6yGA-kK.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Numbers Game</title>
-      <link>https://www.penny-arcade.com/comic/2026/09/28/numbers-game</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/09/28/numbers-game</guid>
+      <link>https://assets.penny-arcade.com/comics/20260928-nbuSMkCe.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/09/28/numbers-game</guid>
       <pubDate>Mon, 28 Sep 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20260928-nbuSMkCe.jpg" alt="Numbers Game" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260928-nbuSMkCe.jpg" alt="Numbers Game" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20260928-nbuSMkCe.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Goerbemisdag</title>
-      <link>https://www.penny-arcade.com/comic/2026/09/25/goerbemisdag</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/09/25/goerbemisdag</guid>
+      <link>https://assets.penny-arcade.com/comics/20260925-y6cRoB2t.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/09/25/goerbemisdag</guid>
       <pubDate>Fri, 25 Sep 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20260925-y6cRoB2t.jpg" alt="Goerbemisdag" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260925-y6cRoB2t.jpg" alt="Goerbemisdag" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20260925-y6cRoB2t.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>The Euphemism Treadmill</title>
-      <link>https://www.penny-arcade.com/comic/2026/09/23/the-euphemism-treadmill</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/09/23/the-euphemism-treadmill</guid>
+      <link>https://assets.penny-arcade.com/comics/20260923-Yqia8ZKi.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/09/23/the-euphemism-treadmill</guid>
       <pubDate>Wed, 23 Sep 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20260923-Yqia8ZKi.jpg" alt="The Euphemism Treadmill" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260923-Yqia8ZKi.jpg" alt="The Euphemism Treadmill" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20260923-Yqia8ZKi.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Casuality</title>
-      <link>https://www.penny-arcade.com/comic/2026/09/21/casuality</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/09/21/casuality</guid>
+      <link>https://assets.penny-arcade.com/comics/20260921--qVZ9yjQ.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/09/21/casuality</guid>
       <pubDate>Mon, 21 Sep 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20260921--qVZ9yjQ.jpg" alt="Casuality" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260921--qVZ9yjQ.jpg" alt="Casuality" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20260921--qVZ9yjQ.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Homecoming</title>
-      <link>https://www.penny-arcade.com/comic/2026/09/18/homecoming</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/09/18/homecoming</guid>
+      <link>https://assets.penny-arcade.com/comics/20260918-ejT3R9ji.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/09/18/homecoming</guid>
       <pubDate>Fri, 18 Sep 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20260918-ejT3R9ji.jpg" alt="Homecoming" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260918-ejT3R9ji.jpg" alt="Homecoming" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20260918-ejT3R9ji.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>A Blue Line To A Cuck Chair</title>
-      <link>https://www.penny-arcade.com/comic/2026/09/16/a-blue-line-to-a-cuck-chair</link>
-      <guid isPermaLink="true">https://www.penny-arcade.com/comic/2026/09/16/a-blue-line-to-a-cuck-chair</guid>
+      <link>https://assets.penny-arcade.com/comics/20260916-uXIq3k3J.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/09/16/a-blue-line-to-a-cuck-chair</guid>
       <pubDate>Wed, 16 Sep 2026 07:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20260916-uXIq3k3J.jpg" alt="A Blue Line To A Cuck Chair" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260916-uXIq3k3J.jpg" alt="A Blue Line To A Cuck Chair" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20260916-uXIq3k3J.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
