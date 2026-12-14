@@ -15,6 +15,8 @@ from pathlib import Path
 
 SOURCE = "https://www.penny-arcade.com/feed"
 OUT = Path(__file__).parent / "docs" / "feed.xml"
+CONTENT = "http://purl.org/rss/1.0/modules/content/"
+MEDIA = "http://search.yahoo.com/mrss/"
 UA = {"User-Agent": "pa-comics-feed/1.0 (personal RSS filter)"}
 OG_IMAGE = re.compile(
     r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']'
@@ -35,7 +37,7 @@ def known_images():
         return {}
     cache = {}
     for item in ET.parse(OUT).getroot().iter("item"):
-        link = item.findtext("link")
+        link = item.findtext("guid") or item.findtext("link")
         m = re.search(r'src="([^"]+)"', item.findtext("description") or "")
         if link and m:
             cache[link] = html.unescape(m.group(1))
@@ -68,6 +70,8 @@ def main():
             "img": img,
         })
 
+    ET.register_namespace("content", CONTENT)
+    ET.register_namespace("media", MEDIA)
     rss = ET.Element("rss", version="2.0")
     ch = ET.SubElement(rss, "channel")
     ET.SubElement(ch, "title").text = "Penny Arcade (comics only)"
@@ -77,13 +81,18 @@ def main():
     for it in items:
         e = ET.SubElement(ch, "item")
         ET.SubElement(e, "title").text = it["title"]
-        ET.SubElement(e, "link").text = it["link"]
-        ET.SubElement(e, "guid", isPermaLink="true").text = it["link"]
+        # Link straight to the strip image, so readers that load the linked page
+        # (full-article / reader view) get only the comic, not the site's text.
+        ET.SubElement(e, "link").text = it["img"] or it["link"]
+        ET.SubElement(e, "guid", isPermaLink="false").text = it["link"]
         if it["pubDate"]:
             ET.SubElement(e, "pubDate").text = it["pubDate"]
-        desc = (f'<img src="{html.escape(it["img"])}" alt="{html.escape(it["title"])}" />'
-                if it["img"] else f'<a href="{html.escape(it["link"])}">Read the comic</a>')
-        ET.SubElement(e, "description").text = desc
+        body = (f'<img src="{html.escape(it["img"])}" alt="{html.escape(it["title"])}" />'
+                if it["img"] else "")
+        ET.SubElement(e, "description").text = body
+        ET.SubElement(e, f"{{{CONTENT}}}encoded").text = body
+        if it["img"]:
+            ET.SubElement(e, f"{{{MEDIA}}}content", url=it["img"], medium="image", type="image/jpeg")
 
     OUT.parent.mkdir(exist_ok=True)
     ET.indent(rss)
