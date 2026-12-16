@@ -4,7 +4,7 @@
     <title>Penny Arcade (comics only)</title>
     <link>https://www.penny-arcade.com/comic</link>
     <description>Penny Arcade strips, without the news posts.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 03:49:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:01:59 +0000</lastBuildDate>
     <item>
       <title>.MPREG</title>
       <link>https://assets.penny-arcade.com/comics/20261214-ATo4YYGC.jpg</link>
@@ -346,15 +346,6 @@
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20260918-ejT3R9ji.jpg" alt="Homecoming" /&gt;</description>
       <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260918-ejT3R9ji.jpg" alt="Homecoming" /&gt;</content:encoded>
       <media:content url="https://assets.penny-arcade.com/comics/20260918-ejT3R9ji.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>A Blue Line To A Cuck Chair</title>
-      <link>https://assets.penny-arcade.com/comics/20260916-uXIq3k3J.jpg</link>
-      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/09/16/a-blue-line-to-a-cuck-chair</guid>
-      <pubDate>Wed, 16 Sep 2026 07:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.penny-arcade.com/comics/20260916-uXIq3k3J.jpg" alt="A Blue Line To A Cuck Chair" /&gt;</description>
-      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260916-uXIq3k3J.jpg" alt="A Blue Line To A Cuck Chair" /&gt;</content:encoded>
-      <media:content url="https://assets.penny-arcade.com/comics/20260916-uXIq3k3J.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
