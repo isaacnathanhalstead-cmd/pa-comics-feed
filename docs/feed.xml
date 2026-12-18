@@ -4,7 +4,7 @@
     <title>Penny Arcade (comics only)</title>
     <link>https://www.penny-arcade.com/comic</link>
     <description>Penny Arcade strips, without the news posts.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 03:52:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:05:16 +0000</lastBuildDate>
     <item>
       <title>Steaming Waxen Flaxen</title>
       <link>https://assets.penny-arcade.com/comics/20261216-kep_79eo.jpg</link>
@@ -346,15 +346,6 @@
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20260921--qVZ9yjQ.jpg" alt="Casuality" /&gt;</description>
       <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260921--qVZ9yjQ.jpg" alt="Casuality" /&gt;</content:encoded>
       <media:content url="https://assets.penny-arcade.com/comics/20260921--qVZ9yjQ.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Homecoming</title>
-      <link>https://assets.penny-arcade.com/comics/20260918-ejT3R9ji.jpg</link>
-      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/09/18/homecoming</guid>
-      <pubDate>Fri, 18 Sep 2026 07:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.penny-arcade.com/comics/20260918-ejT3R9ji.jpg" alt="Homecoming" /&gt;</description>
-      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260918-ejT3R9ji.jpg" alt="Homecoming" /&gt;</content:encoded>
-      <media:content url="https://assets.penny-arcade.com/comics/20260918-ejT3R9ji.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
