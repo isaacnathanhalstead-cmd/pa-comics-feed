@@ -4,7 +4,7 @@
     <title>Penny Arcade (comics only)</title>
     <link>https://www.penny-arcade.com/comic</link>
     <description>Penny Arcade strips, without the news posts.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 03:59:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:29:25 +0000</lastBuildDate>
     <item>
       <title>Telebone</title>
       <link>https://assets.penny-arcade.com/comics/20261218-G5n3S8FV.jpg</link>
@@ -346,15 +346,6 @@
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20260923-Yqia8ZKi.jpg" alt="The Euphemism Treadmill" /&gt;</description>
       <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260923-Yqia8ZKi.jpg" alt="The Euphemism Treadmill" /&gt;</content:encoded>
       <media:content url="https://assets.penny-arcade.com/comics/20260923-Yqia8ZKi.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Casuality</title>
-      <link>https://assets.penny-arcade.com/comics/20260921--qVZ9yjQ.jpg</link>
-      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/09/21/casuality</guid>
-      <pubDate>Mon, 21 Sep 2026 07:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.penny-arcade.com/comics/20260921--qVZ9yjQ.jpg" alt="Casuality" /&gt;</description>
-      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260921--qVZ9yjQ.jpg" alt="Casuality" /&gt;</content:encoded>
-      <media:content url="https://assets.penny-arcade.com/comics/20260921--qVZ9yjQ.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
