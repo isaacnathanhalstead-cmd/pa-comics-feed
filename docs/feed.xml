@@ -4,7 +4,16 @@
     <title>Penny Arcade (comics only)</title>
     <link>https://www.penny-arcade.com/comic</link>
     <description>Penny Arcade strips, without the news posts.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 07:29:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:04:59 +0000</lastBuildDate>
+    <item>
+      <title>Speelycaptors</title>
+      <link>https://assets.penny-arcade.com/comics/20261221-0FGXXFFh.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/12/21/speelycaptors</guid>
+      <pubDate>Mon, 21 Dec 2026 08:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.penny-arcade.com/comics/20261221-0FGXXFFh.jpg" alt="Speelycaptors" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261221-0FGXXFFh.jpg" alt="Speelycaptors" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261221-0FGXXFFh.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>Telebone</title>
       <link>https://assets.penny-arcade.com/comics/20261218-G5n3S8FV.jpg</link>
