@@ -4,7 +4,7 @@
     <title>Penny Arcade (comics only)</title>
     <link>https://www.penny-arcade.com/comic</link>
     <description>Penny Arcade strips, without the news posts.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 03:56:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:11:05 +0000</lastBuildDate>
     <item>
       <title>Speelycaptors</title>
       <link>https://assets.penny-arcade.com/comics/20261221-0FGXXFFh.jpg</link>
@@ -346,15 +346,6 @@
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20260925-y6cRoB2t.jpg" alt="Goerbemisdag" /&gt;</description>
       <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260925-y6cRoB2t.jpg" alt="Goerbemisdag" /&gt;</content:encoded>
       <media:content url="https://assets.penny-arcade.com/comics/20260925-y6cRoB2t.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>The Euphemism Treadmill</title>
-      <link>https://assets.penny-arcade.com/comics/20260923-Yqia8ZKi.jpg</link>
-      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/09/23/the-euphemism-treadmill</guid>
-      <pubDate>Wed, 23 Sep 2026 07:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.penny-arcade.com/comics/20260923-Yqia8ZKi.jpg" alt="The Euphemism Treadmill" /&gt;</description>
-      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260923-Yqia8ZKi.jpg" alt="The Euphemism Treadmill" /&gt;</content:encoded>
-      <media:content url="https://assets.penny-arcade.com/comics/20260923-Yqia8ZKi.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
