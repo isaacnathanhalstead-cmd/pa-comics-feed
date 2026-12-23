@@ -4,7 +4,16 @@
     <title>Penny Arcade (comics only)</title>
     <link>https://www.penny-arcade.com/comic</link>
     <description>Penny Arcade strips, without the news posts.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 07:11:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:56:07 +0000</lastBuildDate>
+    <item>
+      <title>Carahdras</title>
+      <link>https://assets.penny-arcade.com/comics/20261223-OvHDWvvQ.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/12/23/carahdras</guid>
+      <pubDate>Wed, 23 Dec 2026 08:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.penny-arcade.com/comics/20261223-OvHDWvvQ.jpg" alt="Carahdras" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261223-OvHDWvvQ.jpg" alt="Carahdras" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261223-OvHDWvvQ.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>Speelycaptors</title>
       <link>https://assets.penny-arcade.com/comics/20261221-0FGXXFFh.jpg</link>
