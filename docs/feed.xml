@@ -4,7 +4,16 @@
     <title>Penny Arcade (comics only)</title>
     <link>https://www.penny-arcade.com/comic</link>
     <description>Penny Arcade strips, without the news posts.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 07:12:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:52:58 +0000</lastBuildDate>
+    <item>
+      <title>Le Boite De Bad Times :(</title>
+      <link>https://assets.penny-arcade.com/comics/20261225-plO5pZ6D.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/12/25/le-boite-de-bad-times</guid>
+      <pubDate>Fri, 25 Dec 2026 08:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.penny-arcade.com/comics/20261225-plO5pZ6D.jpg" alt="Le Boite De Bad Times :(" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261225-plO5pZ6D.jpg" alt="Le Boite De Bad Times :(" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261225-plO5pZ6D.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>Carahdras</title>
       <link>https://assets.penny-arcade.com/comics/20261223-OvHDWvvQ.jpg</link>
