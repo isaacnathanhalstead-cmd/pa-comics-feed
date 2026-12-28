@@ -4,7 +4,16 @@
     <title>Penny Arcade (comics only)</title>
     <link>https://www.penny-arcade.com/comic</link>
     <description>Penny Arcade strips, without the news posts.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 07:33:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:07:53 +0000</lastBuildDate>
+    <item>
+      <title>Mr. Mysterioso</title>
+      <link>https://assets.penny-arcade.com/comics/20261228-a-xfi8ZD.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/12/28/mr-mysterioso</guid>
+      <pubDate>Mon, 28 Dec 2026 08:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.penny-arcade.com/comics/20261228-a-xfi8ZD.jpg" alt="Mr. Mysterioso" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261228-a-xfi8ZD.jpg" alt="Mr. Mysterioso" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20261228-a-xfi8ZD.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>Le Boite De Bad Times :(</title>
       <link>https://assets.penny-arcade.com/comics/20261225-plO5pZ6D.jpg</link>
