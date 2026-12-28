@@ -4,7 +4,7 @@
     <title>Penny Arcade (comics only)</title>
     <link>https://www.penny-arcade.com/comic</link>
     <description>Penny Arcade strips, without the news posts.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 04:01:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:33:31 +0000</lastBuildDate>
     <item>
       <title>Le Boite De Bad Times :(</title>
       <link>https://assets.penny-arcade.com/comics/20261225-plO5pZ6D.jpg</link>
@@ -346,15 +346,6 @@
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20260930-P6yGA-kK.jpg" alt="The Race Galactic" /&gt;</description>
       <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260930-P6yGA-kK.jpg" alt="The Race Galactic" /&gt;</content:encoded>
       <media:content url="https://assets.penny-arcade.com/comics/20260930-P6yGA-kK.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Numbers Game</title>
-      <link>https://assets.penny-arcade.com/comics/20260928-nbuSMkCe.jpg</link>
-      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/09/28/numbers-game</guid>
-      <pubDate>Mon, 28 Sep 2026 07:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.penny-arcade.com/comics/20260928-nbuSMkCe.jpg" alt="Numbers Game" /&gt;</description>
-      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260928-nbuSMkCe.jpg" alt="Numbers Game" /&gt;</content:encoded>
-      <media:content url="https://assets.penny-arcade.com/comics/20260928-nbuSMkCe.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
