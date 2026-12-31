@@ -4,7 +4,7 @@
     <title>Penny Arcade (comics only)</title>
     <link>https://www.penny-arcade.com/comic</link>
     <description>Penny Arcade strips, without the news posts.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 21:47:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:02:18 +0000</lastBuildDate>
     <item>
       <title>Standing Room Only</title>
       <link>https://assets.penny-arcade.com/comics/20261230-v6EuIudr.jpg</link>
@@ -355,6 +355,15 @@
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261002-Jd1PjjQ9.jpg" alt="World of Warcraft Never" /&gt;</description>
       <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261002-Jd1PjjQ9.jpg" alt="World of Warcraft Never" /&gt;</content:encoded>
       <media:content url="https://assets.penny-arcade.com/comics/20261002-Jd1PjjQ9.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The Race Galactic</title>
+      <link>https://assets.penny-arcade.com/comics/20260930-P6yGA-kK.jpg</link>
+      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/09/30/the-race-galactic</guid>
+      <pubDate>Wed, 30 Sep 2026 07:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.penny-arcade.com/comics/20260930-P6yGA-kK.jpg" alt="The Race Galactic" /&gt;</description>
+      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20260930-P6yGA-kK.jpg" alt="The Race Galactic" /&gt;</content:encoded>
+      <media:content url="https://assets.penny-arcade.com/comics/20260930-P6yGA-kK.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
