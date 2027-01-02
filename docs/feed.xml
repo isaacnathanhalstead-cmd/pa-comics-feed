@@ -4,7 +4,7 @@
     <title>Penny Arcade (comics only)</title>
     <link>https://www.penny-arcade.com/comic</link>
     <description>Penny Arcade strips, without the news posts.</description>
-    <lastBuildDate>Sat, 02 Jan 2027 06:59:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:44:57 +0000</lastBuildDate>
     <item>
       <title>The Cult Of The Spool</title>
       <link>https://assets.penny-arcade.com/comics/20270101-2LUTCne9.jpg</link>
@@ -355,15 +355,6 @@
       <description>&lt;img src="https://assets.penny-arcade.com/comics/20261005-K9p5HnDL.jpg" alt="Limited-Time Offer" /&gt;</description>
       <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261005-K9p5HnDL.jpg" alt="Limited-Time Offer" /&gt;</content:encoded>
       <media:content url="https://assets.penny-arcade.com/comics/20261005-K9p5HnDL.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>World of Warcraft Never</title>
-      <link>https://assets.penny-arcade.com/comics/20261002-Jd1PjjQ9.jpg</link>
-      <guid isPermaLink="false">https://www.penny-arcade.com/comic/2026/10/02/world-of-warcraft-never</guid>
-      <pubDate>Fri, 02 Oct 2026 07:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.penny-arcade.com/comics/20261002-Jd1PjjQ9.jpg" alt="World of Warcraft Never" /&gt;</description>
-      <content:encoded>&lt;img src="https://assets.penny-arcade.com/comics/20261002-Jd1PjjQ9.jpg" alt="World of Warcraft Never" /&gt;</content:encoded>
-      <media:content url="https://assets.penny-arcade.com/comics/20261002-Jd1PjjQ9.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
